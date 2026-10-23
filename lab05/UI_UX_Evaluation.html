@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Evaluation</title>
+    <style>
+
+        header {
+            color: white;
+            background-color: #060d2b;
+            padding: 45px 20px;
+            border-bottom: 5px solid #0092d5;
+            text-align: center;
+        }
+        
+        .header-title a {
+            display: block;
+            margin-top: 10px;
+        }
+
+        header h1::after {
+            content: "";
+            display: block;
+            width: 500px;
+            height: 3px;
+            background-color: #0092d5;
+            margin: 20px auto 0;
+        }
+
+        h1 {
+            color: white; 
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2.5rem);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 3px 5px #000000;
+        }
+
+        header h1 a {
+            color: #69c6f4;
+            text-decoration: none;
+        }
+
+        header h1 a:hover {
+            color: white; 
+            text-decoration: underline;
+        }
+
+        header h1 a:focus-visible {
+            outline: 3px solid #ffffff;
+            outline-offset: 5px;
+        }
+
+        body {
+            font-family: Arial, Helvetica sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+            color: #201b3a;
+            margin: 0;
+            padding: 0;
+        }
+
+        section {
+            padding: 25px;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+        }
+
+        section p, section dd {
+            max-width: fit-content;
+            line-height: 1.7;
+        }
+
+        .crap {
+            margin-bottom: 30px;
+        }
+
+        .section1 {
+            background-color: #e8f4fc;
+        }
+
+        .section2 {
+            background-color: #dce8f2;
+        }
+
+        .section3 {
+            background-color: #f5f4f5;
+        }
+
+        .section4 {
+            background-color: #d3d3d3;
+        }
+
+        .image-shape {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+                p {
+                    margin-top: 8px;
+                    line-height: 1.6;
+                }
+                dt {
+                  margin-top: 20px;
+                  font-weight: bold;
+                  font-size: 1.2em;
+                }
+
+                dd {
+                    margin-top: 8px; 
+                    line-height: 1.6;
+                }
+                .crap {
+                    text-align: center;
+                    font-size: 3.5em;
+                    font-weight: bold;
+                    text-shadow: 3px 3px 5px gray;
+                    margin-top: 30px;
+                    margin-bottom: 20px;
+                }
+
+                .c-letter {
+                    color: red;
+                }
+
+                .r-letter {
+                    color: blue;
+                }
+
+                .a-letter {
+                    color: green;
+                }
+
+                .p-letter {
+                    color: orange;
+            }
+              </style>
+</head>
+
+<body>
+
+    <main>
+
+        <header>
+            <h1>UI/UX Evaluation: 
+            <span class="header-title">
+                <a href="https://knowbeforeyoufly.org">
+                    Know Before You Fly
+                </a>
+            </span>
+            </h1>
+        </header>
+
+         <section class="section1">
+            
+            <img src="images/website_homepage.png" 
+                alt="Accessibility Checker Results." 
+                title="Accessibility Checker Results."
+                class="image-shape">
+            
+            <h2>Website Usability & Experience </h2>
+
+            <dl>
+                <dt><b>Website Organization:</b></dt>
+                <dd>
+                    Know before you fly has a structured layout that makes finding information easy.
+                    The navigation menu separates information into different categories,
+                    allowing visitors to find what they need without searching through several pages.
+                </dd>
+
+              <dt><b>Target Audience:</b></dt>
+                <dd>
+                    The target audience for Know Before You Fly includes beginner, intermediate, and advanced drone pilots. 
+                    The website provides beginners with information on where to start and the basic rules and regulations of flying drones. 
+                    It also offers intermediate and advanced pilots resources and tips to help take their careers or hobbies to the next level. 
+                    Overall, the website provides useful information for pilots of all experience levels while emphasizing safe flying practices and compliance with FAA regulations.
+                </dd>
+
+                <dt><b>Website Efficiency:</b></dt>
+                <dd>
+                    I found the website easy to navigate. Most of the information I was looking for was accessible within a few clicks. 
+                    This saves time and makes the website more convenient for visitors.
+                </dd>
+
+                <dt><b>Website Engagement:</b></dt>
+                <dd>
+                    Know Before You Fly has a consistent color theme throughout its website, with enough visuals on each page to keep visitors engaged. 
+                    The images are spaced out nicely without being crowded by text or other images. 
+                    The links to additional resources are also bright and easy to identify. 
+                    Although the website isn't necessarily entertaining, it doesn't feel boring either. 
+                    Its main focus is providing information, and I think the overall design does a good job of keeping visitors engaged without distracting them from the content.
+                </dd>
+
+              <dt><b>Website Effectiveness:</b></dt>
+                <dd>
+                   Know Before You Fly is an effective website because it provides users with clear information based on their experience level. 
+                   The website has a complete section dedicated to beginner drone pilots, explaining what they need to know before flying. 
+                   I was able to find the information I was looking for within 4 clicks. 
+                   This shows that the website is organized in a way that helps users complete their goals accurately without much difficulty.
+                </dd>
+
+                
+            
+            </dl>
+        </section>
+
+        <section class="section2">
+            <h2>Accessibility Checker!</h2>
+
+             <img src="images/checker_score.png"
+                alt="Accessibility Checker Results." 
+                title="Accessibility Checker Results."
+                class="image-shape">
+
+            <p>
+               Running Know Before You Fly through the accessibility checker, it received an audit score of <b>72 out of 100,</b> 
+               which is considered <em>"not compliant"</em>. The website passed 40 audits but had one critical accessibility issue affecting seven elements. 
+               The main issue determined was the color contrast between the text and background. 
+               Some blue links and text against a white background had a contrast ratio of 3.46:1, which is below the recommended 4.5:1 minimum for normal text. 
+               This could make it difficult for people with low vision or colorblindness to read certain information on the website.
+            </p>
+        </section>
+
+        <section class="section3">
+            <h2 class="crap">
+                <span class="c-letter">C.</span>
+                <span class="r-letter">R.</span>
+                <span class="a-letter">A.</span>
+                <span class="p-letter">P.</span>
+                Design Principles
+            </h2>
+
+            <p>
+            <b>Know Before You Fly</b> uses the Repetition principle throughout its website.
+            The colors, fonts, and navigation layout remain consistent across different
+            pages. This helps give the website a professional appearance and makes it
+            easier for visitors to navigate.
+            </p>
+        </section>
+
+        <section class="section4">
+
+            <h2>Recommendations:</h2>
+
+            <dl>
+                <dt>Accessibility</dt>
+
+                <dd>A recommendation I would make is to change the light blue link text 
+                    to a darker blue so the words are easier to read and meet WCAG contrast standards.
+                </dd>
+
+                <dt>Engagement</dt>
+
+                <dd>Another recommendation would be to include more interactive content, 
+                    such as short educational videos or quizzes about drone safety and FAA regulations. 
+                    Although the website is informative and easy to navigate, 
+                    adding interactive features could make the learning experience more engaging, 
+                    especially for beginner drone pilots.
+                </dd>
+            </dl>    
+
+        </section>
+        
+       
+
+
+
+    </main>
+    
+</body>
+</html>
