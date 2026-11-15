@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Listing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Contact Form</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="tierlist.html">Tier List</a></li>
+            <li><a href="tierlist.html#reflection">Reflection</a></li>
+            <li><a href="tierlist.html#resources">Resources</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form action="submit_form" method="post" class="contact-form">
+
+            <fieldset>
+                <legend>Contact Information</legend>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="comments">Comments:</label>
+                <textarea id="comments" name="comments" required></textarea>
+             </fieldset>
+
+            <fieldset>
+                <legend>GTA Fan Questions:</legend>
+
+                <p>1. Which GTA game is your favorite?</p>
+
+                    <input type="radio" id="sanandreas"
+                    name="favorite" value="San Andreas">
+                    <label for="sanandreas">San Andreas</label>
+
+                    <input type="radio" id="gtav"
+                    name="favorite" value="GTA V">
+                    <label for="gtav">GTA V</label>
+
+                    <input type="radio" id="vicecity"
+                    name="favorite" value="Vice City">
+                    <label for="vicecity">Vice City</label>
+
+                    <input type="radio" id="gtaiv"
+                    name="favorite" value="GTA IV">
+                    <label for="gtaiv">GTA IV</label>
+
+                    <input type="radio" id="gtaiii"
+                    name="favorite" value="GTA III">
+                    <label for="gtaiii">GTA III</label>
+
+                    <input type="radio" id="gtaii"
+                    name="favorite" value="GTA II">
+                    <label for="gtaii">GTA II</label>
+
+                    <input type="radio" id="grandtheftautoi"
+                    name="favorite" value="Grand Theft Auto I">
+                    <label for="grandtheftautoi">Grand Theft Auto I</label>
+
+                     <p>2. Who is your favorite GTA main character?</p>
+
+                     <label for="tier">Select a character:</label>
+                     <select id="tier" name="tier" required>
+                         <option value="">-- Please choose an option --</option>
+                         <option value="carljohnson">Carl Johnson "CJ"</option>
+                         <option value="brian">Brian</option>
+                         <option value="michael">Michael</option>
+                         <option value="franklin">Franklin</option>
+                         <option value="trevor">Trevor</option>
+                         <option value="nikobellic">Niko Bellic</option>
+                         <option value="claude">Claude</option>
+                         <option value="tommyvercetti">Tommy Vercetti</option>
+                     </select>
+
+                    <p>3. Which GTA games have you played? (Check all that apply)</p>
+
+                    <input type="checkbox" id="sanandreasplayed"
+                    name="played" value="San Andreas">
+                    <label for="sanandreasplayed">San Andreas</label>
+
+                    <input type="checkbox" id="gtavplayed"
+                    name="played" value="GTA V">
+                    <label for="gtavplayed">GTA V</label>
+
+                    <input type="checkbox" id="vicecityplayed"
+                    name="played" value="Vice City">
+                    <label for="vicecityplayed">Vice City</label>
+
+                    <input type="checkbox" id="gtaivplayed"
+                    name="played" value="GTA IV">
+                    <label for="gtaivplayed">GTA IV</label>
+
+                    <input type="checkbox" id="gtaiiiplayed"
+                    name="played" value="GTA III">
+                    <label for="gtaiiiplayed">GTA III</label>
+
+                    <input type="checkbox" id="gtaiiplayed"
+                    name="played" value="GTA II">
+                    <label for="gtaiiplayed">GTA II</label>
+
+                    <input type="checkbox" id="grandtheftautoiplayed"
+                    name="played" value="Grand Theft Auto I">
+                    <label for="grandtheftautoiplayed">Grand Theft Auto I</label>
+
+                </fieldset>
+
+                <div class="submit-buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </div>
+           
+        </form>
+    </main>
+
+
+    
+</body>
+</html>
