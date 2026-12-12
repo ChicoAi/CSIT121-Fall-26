@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../style.css">
+   
+        <title>AI Automation | Lab 08</title>
+    </head>
+    <body>
+
+        <header>
+
+            <h1> Lab 08: Responsive Navigation </h1>
+
+            <nav aria-label="Portfolio navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../skills.html">Skills</a></li>
+                    <li><a href="../projects.html">Projects</a></li>
+                    <li><a href="../reflection.html">Reflection</a></li>
+                </ul>
+
+            </nav>
+
+            <div class="topnav" id="myTopnav">
+
+                <a href="homepage.html">Home 🏠</a>
+                <a href="drone.html">We Fly Drones 🛩️</a>
+                <a href="iRobot.html" class="active" aria-current="page">AI Automation 🤖</a>
+                <a href="nickYoungFace.html">My GIF 🕺🏼</a>
+                <a href="javascript:void(0);"
+                    class="icon"
+                    onclick="myFunction()"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false">
+                    <span aria-hidden="true">&#9776;</span>
+                </a>
+            </div>
+
+        </header>
+
+
+
+        <main class="lab-content">
+
+            <section>
+
+                <h2>AI Automation</h2>
+
+                <img src="images/iRobot.png" alt="Robot smiling." width="468">
+
+            </section>
+            
+            
+            
+            <section>
+                <h2> PNG File</h2>
+
+                <p>
+                    This PNG file shows the robot from the movie "iRobot", but smiling. 
+                    I like when people choose to remake images to make them relatable with just a simple caption. 
+                    But this image highlights my interests for AI and automation. There are mixed views and opinions
+                    about AI. A lot of back and forth on the dangers of it and the wonders it will do for the advancement of civilization. 
+                    Two things can be true at the same time, right? Ultimately, I am interested to see how AI develops in the future.  
+                </p>
+                
+            </section>
+
+            <section>
+                <h2> Resource </h2>
+                <p>
+                    Imgflip. “I robot tesla smiling.” Imgflip,
+                    https://imgflip.com/memetemplate/560699311/i-robot-tesla-smiling. Accessed 26 Sept. 2026.
+                </p>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Micheal Moore | Developer Portfolio</p>
+            <p>CSIT 121 - Web Standards | Fall 2026</p>
+        </footer>
+
+        <script>
+            function myFunction() {
+                var x = document.getElementById("myTopnav");
+                var button = x.querySelector(".icon");
+
+                if (x.className === "topnav") {
+                    x.className += " responsive";
+                    button.setAttribute("aria-expanded", "true");
+                } 
+                else {
+                    x.className = "topnav";
+                    button.setAttribute("aria-expanded", "false");
+                }
+            }
+        </script>
+        
+    </body>
+
+</html>

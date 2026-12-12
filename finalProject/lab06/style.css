@@ -1,0 +1,128 @@
+body {
+  font-family: "Times New Roman", sans-serif;
+  background-color: antiqueWhite;
+  color: #333333;
+}
+
+div {
+    text-align: center;
+}
+
+.list ol {
+    width: fit-content;
+    margin: 0 auto;
+    text-align: left;
+}
+
+h1 {
+    color: orangered;
+    text-decoration: underline;
+}
+
+h1, h2, #para1 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    border: 2px solid lightslategray;
+    padding: 10px 10px 10px 10px;
+}
+
+.list {
+    text-align: center;
+    color: black;
+}
+
+h3 {
+    text-align: center; 
+    color: darkgreen;
+}
+
+:link {
+    color: orangered;
+       
+}
+
+a:visited {
+    color: darkgreen;
+}
+
+nav a:link, 
+nav a:visited,
+.resources a:link,
+.resources a:visited 
+    {
+        padding: 14px 25px;
+        display: inline-block;
+        background-color: orangered;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        box-shadow: 0 5px 5px  darkred;
+        border-radius: 6px;
+
+    }
+
+nav a:hover, 
+.resources a:hover {
+    color: darkgreen;
+    color: white;
+}    
+
+nav a:active,
+.resources a:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 darkred;
+}
+
+nav li {
+    margin-bottom: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    list-style: none;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+#lab3 {
+    text-align: center;
+    background-color: yellow;
+}
+
+.posts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.resources {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 10px;
+}
+
+.resources li {
+    margin-bottom: 15px;
+}
+
+
+@media (min-width: 768px) 
+{
+    .posts {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+footer {
+  font-size: 14px;
+}

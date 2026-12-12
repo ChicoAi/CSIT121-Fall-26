@@ -1,0 +1,260 @@
+body 
+{
+    background-color: #242424;
+    color: #FFFFFF;
+    font-family: Helvetica, Arial, sans-serif;
+    margin: 0;
+}
+
+header
+ {
+    background-color: #242424;
+    color: #FFFFFF;
+    padding: 10px;
+    text-align: center;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+p, .reflection
+ {
+    color:  #CD7F32;
+
+}
+
+nav 
+{
+    background-color: #484947;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul 
+{
+    list-style-type: none;
+    margin: 10px;
+    padding: 0;
+}
+
+
+nav li 
+{
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a,
+.resources a
+{
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+.resources a:hover
+{
+    color: #ffd700;
+}
+
+
+
+
+
+table 
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, caption
+{
+    background-color:black;
+    ;
+    color: #CD7F32;
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+}
+
+th, td 
+{
+    border: 1px black;
+    padding: 10px;
+    margin: 0;
+    text-align: center;
+}
+
+.s-tier 
+{
+    color: black;
+    background-color: #FFD700; /* Gold */
+}
+
+.a-tier 
+{
+    color: black;
+    background-color: #C0C0C0; /* Silver */
+}
+
+.b-tier 
+{
+    color: black;
+    background-color: #CD7F32; /* Bronze */
+}
+
+.c-tier 
+{
+    color: black;
+    background-color: #7D7F7C; /* Medium Gray */
+}
+
+.d-tier 
+{
+    color: black;
+    background-color: #484947; /* Darker Gray */
+}
+
+tbody td 
+{
+    background-color: #242424;
+    padding: 5px;
+    text-align: center;
+}
+
+tbody img 
+{
+    width: 100px;
+    height: 140px;
+}
+
+.reflection
+{
+    background-color: #484947;
+    padding: 20px;
+}
+
+.reflection p
+{
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1.6;
+}
+
+.reflection h2,
+.resources h3,
+.tierlist h2
+{
+    text-align: center;
+    font-size: 30px;
+}
+
+article .resources, h3, h2
+{
+    background-color: #484947;
+    color: #CD7F32;
+    padding: 10px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.resources 
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.resources th, .resources td 
+{
+    background-color: #484947;
+    color: black;
+    border: 1px solid #484947;
+    padding: 12px;
+    text-align: center;
+}
+
+.resources th
+{
+    background-color: #484947;
+    color: white;
+}
+
+.contact-form 
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.contact-form legend 
+{
+    color: #FFD700;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea 
+{
+    display: block;
+    font-size: 20px;
+   width: 90%;
+   padding: 10px;
+   margin: 8px 0 15px;
+}
+
+
+.contact-form fieldset:nth-of-type(2) {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"]
+{
+    margin: 8px 5px 8px 0;
+}
+
+.contact-form input[type="radio"] + label,
+.contact-form input[type="checkbox"] + label 
+{
+    display: inline-block;
+    margin-right: 15px;
+    
+}
+
+.submit-buttons
+{
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.submit-buttons button
+{
+    background-color: #CD7F32;
+    color: #FFFFFF;
+    border: 2px solid #FFD700;
+    padding: 12px 25px;
+    margin: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+.form-buttons button:hover 
+{
+    background-color: #FFD700;
+    color: #000000;
+}
+
+@media (max-width: 768px) 
+{
+    .contact-form 
+    {
+        grid-template-columns: 1fr;
+    }
+}

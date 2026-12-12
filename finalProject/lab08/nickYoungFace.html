@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    
+    <title>My GIF | Lab 08</title>
+</head>
+
+<body>
+
+    <header>
+        
+        <h1> Lab 08: Responsive Navigation </h1>
+
+            <nav aria-label="Portfolio navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../skills.html">Skills</a></li>
+                    <li><a href="../projects.html">Projects</a></li>
+                    <li><a href="../reflection.html">Reflection</a></li>
+                </ul>
+
+            </nav>
+
+            <div class="topnav" id="myTopnav">
+
+                <a href="homepage.html">Home 🏠</a>
+                <a href="drone.html">We Fly Drones 🛩️</a>
+                <a href="iRobot.html">AI Automation 🤖</a>
+                <a href="nickYoungFace.html" class="active" aria-current="page">My GIF 🕺🏼</a>
+                <a href="javascript:void(0);"
+                    class="icon"
+                    onclick="myFunction()"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false">
+                    <span aria-hidden="true">&#9776;</span>
+                </a>
+            </div>
+
+    </header>
+
+    <main class="lab-content">
+
+        
+
+        <section>
+
+            <h2>That's My GIF</h2>
+        
+            <img src="images/nickYoungFace.gif" 
+                 alt="Former NBA star Nick Young making a confused facial expression." 
+                 width="468">
+        
+        </section>
+        
+        <section>
+
+        <h2> GIF File</h2>
+
+            <p>
+                I picked this GIF because it is the first one that comes to mind when I think about coding. 
+                Learning code feels like learning a completely new language to me. 
+                Sometimes things do not make sense until I actually try them myself and see how they work.
+                When I come across something in coding that has me confused, this Nick Young GIF is basically the face I feel like I make.
+                With how crazy the world can be and how people are always doing different things for attention, I honestly find myself making this same face outside of coding too. 
+                This has been one of my go-to GIFs for a few years now, so it felt like the perfect one to use for this assignment.
+            </p>
+
+        </section>
+        
+        <section>
+
+            <h2>Resources</h2>
+
+            <p class="citation">
+                GIPHY. “Nick Young GIF.” GIPHY, https://giphy.com/gifs/nick-young-xL7PDV9frcudO. Accessed 26 Sept. 2026.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Micheal Moore | Developer Portfolio</p>
+        <p>CSIT 121 - Web Standards | Fall 2026</p>
+    </footer>
+
+     <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            var button = x.querySelector(".icon");
+
+            if (x.className === "topnav") {
+                x.className += " responsive";
+                button.setAttribute("aria-expanded", "true");
+            } 
+            else {
+                x.className = "topnav";
+                button.setAttribute("aria-expanded", "false");
+            }
+        }
+    </script>
+    
+</body>
+</html>
